@@ -1,0 +1,36 @@
+# Maven
+target/
+*.jar
+*.class
+*.log
+*.jar.original
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+dependency-reduced-pom.xml
+
+# Test
+.test.properties
+test-output/
+
+# Local-only (not for GitHub)
+GIT-COMMIT-STRATEGY.md
+
+# Build
+build/
+*.swp
+*.swo
+*~
